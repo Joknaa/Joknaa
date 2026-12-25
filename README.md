@@ -181,27 +181,11 @@
 
 ## 📊 GitHub Stats: 
 
-<!--START_SECTION:waka-Readme-->
 
-<!--END_SECTION:waka-Readme-->
-
-<!--START_SECTION:waka-->
-
-```c#
-From: 01 October 2026 - To: 30 October 2026
-
-Total Time: 49 hrs 43 mins
-
-C#               47 hrs 4 mins         ███████████████████████▓░   94.69 %
-Other            1 hr 2 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
-```
-
-<!--END_SECTION:waka-->
-
-<p align="center" >
+<p align="center">
 <!-- Hide untill it is full of juicy stats --> 
-<!--img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joknaa&theme=dracula" /-->   
-<img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=joknaa&theme=github&hide_title=true&area=false&hide_border=true" >
+<!--img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joknaa&theme=dracula" />   
+<!--img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=joknaa&theme=github&hide_title=true&area=false&hide_border=true" >
 
 
 <br/>
